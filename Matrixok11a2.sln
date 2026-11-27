@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "matrixGyakorlo", "matrixGyakorlo\matrixGyakorlo.csproj", "{FD9DD6C9-866C-45DD-A82D-91D581C2CDFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD9DD6C9-866C-45DD-A82D-91D581C2CDFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD9DD6C9-866C-45DD-A82D-91D581C2CDFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD9DD6C9-866C-45DD-A82D-91D581C2CDFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD9DD6C9-866C-45DD-A82D-91D581C2CDFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A21DAC29-44DC-40E7-B9FA-00836297670D}
+	EndGlobalSection
+EndGlobal
