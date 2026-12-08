@@ -25,6 +25,8 @@ namespace matrixGyakorlo
                 Console.WriteLine();
             }
             Console.WriteLine();
+
+
             //mátrix feltöltése véletlenszerű számokkal
             int[,] matrixV = new int[3,3];
             Random rnd = new Random();
